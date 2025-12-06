@@ -1,0 +1,18 @@
+package com.java.practice;
+
+public class LeapYear {
+
+	public static void main(String[] args) {
+		
+		public boolean isLeapYear(int year) {
+			
+			boolean isLeap = false;
+			
+			if(year % 4) {
+				isLeap = true;
+			}
+		}
+
+	}
+
+}
